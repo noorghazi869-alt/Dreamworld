@@ -2,12 +2,11 @@
 # DREAMWORLD - PARK MANAGER
 # ==========================================
 
-from models.visitor import Visitor
-from models.ticket import Ticket
-from models.attraction import Attraction
-from models.booking import Booking
-from models.sttaf import Staff
-
+from visitor import Visitor
+from ticket import Ticket
+from attraction import Attraction
+from booking import Booking
+from sttaf import Staff
 
 class ParkManager:
 
